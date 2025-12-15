@@ -2,5 +2,8 @@
 let restaurants = ["KFC", "MOMO PARADISE", "Nabezo"];
 let newRestaurants = [];
 // Start coding here
-
+for (let restaurantName of restaurants) {
+  const name = "Restaurant Name:";
+  newRestaurants.push(`${name} ${restaurantName}`);
+}
 console.log(newRestaurants);
