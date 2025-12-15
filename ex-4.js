@@ -1,6 +1,7 @@
 // Exercise #4: Displaying Restaurant Name
-let restaurants = ["KFC", "MOMO PARADISE", "Nabezo"];
-let newRestaurants = [];
-// Start coding here
+let restaurantNames = ["KFC", "MOMO PARADISE", "Nabezo"];
 
-console.log(newRestaurants);
+for (let name of restaurantNames) {
+    console.log("Restaurant Name: " + name);
+}
+
